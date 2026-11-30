@@ -8,6 +8,7 @@
 &lt;/ul>
 &lt;/blockquote>
 &lt;ul>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166191">Enable static-pie on all Musl targets&lt;/a> &lt;em>(merged 7 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166117">Remove ebadf handling from stdio&lt;/a> &lt;em>(merged 10 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/153261">Partially stabilize &lt;code>ptr_alignment_type&lt;/code> as &lt;code>alignment_type&lt;/code>&lt;/a> &lt;em>(merged 20 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/159374">Lower #[no_mangle] to #[symbol_name]/#[link_name]&lt;/a> &lt;em>(merged 23 days ago)&lt;/em>&lt;/li>
