@@ -8,6 +8,7 @@
 &lt;/ul>
 &lt;/blockquote>
 &lt;ul>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/167002">Fix x86 argument passing ABI for small integers&lt;/a> &lt;em>(merged 0 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166973">Retry linking without &lt;code>--no-rosegment&lt;/code> if unsupported&lt;/a> &lt;em>(merged 4 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166191">Enable static-pie on all Musl targets&lt;/a> &lt;em>(merged 14 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166117">Remove ebadf handling from stdio&lt;/a> &lt;em>(merged 17 days ago)&lt;/em>&lt;/li>
@@ -24,6 +25,7 @@
 &lt;/ul>
 &lt;/blockquote>
 &lt;ul>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/164905">Tracking issue for release notes of #163458: stabilize {Rc, Arc}::is_unique&lt;/a> &lt;em>(merged 0 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/164716">Lower UEFI targets through LLVM&amp;rsquo;s *uefi triple&lt;/a> &lt;em>(merged 32 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/149245">Make inline attributes apply to the generated &lt;code>poll&lt;/code> in async fn&lt;/a> &lt;em>(merged 33 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/164641">Stabilize &lt;code>slice_split_once&lt;/code>&lt;/a> &lt;em>(merged 47 days ago)&lt;/em>&lt;/li>
