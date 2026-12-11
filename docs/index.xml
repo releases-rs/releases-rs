@@ -11,7 +11,6 @@
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166791">Check privacy in anon const bodies&lt;/a> &lt;em>(merged 4 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/167002">Fix x86 argument passing ABI for small integers&lt;/a> &lt;em>(merged 4 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/164209">stabilize &lt;code>-Znext-solver=globally&lt;/code>&lt;/a> &lt;em>(merged 7 days ago)&lt;/em>&lt;/li>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166973">Retry linking without &lt;code>--no-rosegment&lt;/code> if unsupported&lt;/a> &lt;em>(merged 8 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166191">Enable static-pie on all Musl targets&lt;/a> &lt;em>(merged 18 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166117">Remove ebadf handling from stdio&lt;/a> &lt;em>(merged 21 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/153261">Partially stabilize &lt;code>ptr_alignment_type&lt;/code> as &lt;code>alignment_type&lt;/code>&lt;/a> &lt;em>(merged 31 days ago)&lt;/em>&lt;/li>
@@ -28,6 +27,7 @@
 &lt;/blockquote>
 &lt;ul>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/164905">Tracking issue for release notes of #163458: stabilize {Rc, Arc}::is_unique&lt;/a> &lt;em>(merged 4 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166973">Retry linking without &lt;code>--no-rosegment&lt;/code> if unsupported&lt;/a> &lt;em>(merged 8 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/164716">Lower UEFI targets through LLVM&amp;rsquo;s *uefi triple&lt;/a> &lt;em>(merged 36 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/149245">Make inline attributes apply to the generated &lt;code>poll&lt;/code> in async fn&lt;/a> &lt;em>(merged 37 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/164641">Stabilize &lt;code>slice_split_once&lt;/code>&lt;/a> &lt;em>(merged 51 days ago)&lt;/em>&lt;/li>
