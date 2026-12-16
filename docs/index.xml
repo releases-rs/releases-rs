@@ -8,6 +8,7 @@
 &lt;/ul>
 &lt;/blockquote>
 &lt;ul>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/167674">Tracking issue for release notes of #167041: use deep fake borrows for patterns that compare against constants in aggregate&lt;/a> &lt;em>(merged 0 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166351">Error when &lt;code>#[export_name]&lt;/code> is used on invalid targets&lt;/a> &lt;em>(merged 3 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166791">Check privacy in anon const bodies&lt;/a> &lt;em>(merged 9 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/167002">Fix x86 argument passing ABI for small integers&lt;/a> &lt;em>(merged 9 days ago)&lt;/em>&lt;/li>
