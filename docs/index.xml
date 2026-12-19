@@ -13,6 +13,7 @@
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166791">Check privacy in anon const bodies&lt;/a> &lt;em>(merged 12 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/167002">Fix x86 argument passing ABI for small integers&lt;/a> &lt;em>(merged 12 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/164209">stabilize &lt;code>-Znext-solver=globally&lt;/code>&lt;/a> &lt;em>(merged 15 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/154065">Stabilize &lt;code>float_bits_const&lt;/code> (&lt;code>fN::BITS&lt;/code>)&lt;/a> &lt;em>(merged 25 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166191">Enable static-pie on all Musl targets&lt;/a> &lt;em>(merged 26 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166117">Remove ebadf handling from stdio&lt;/a> &lt;em>(merged 29 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/153261">Partially stabilize &lt;code>ptr_alignment_type&lt;/code> as &lt;code>alignment_type&lt;/code>&lt;/a> &lt;em>(merged 39 days ago)&lt;/em>&lt;/li>
@@ -28,6 +29,7 @@
 &lt;/ul>
 &lt;/blockquote>
 &lt;ul>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/159161">Tracking issue for release notes of #112811: Tracking Issue for &lt;code>slice_split_once&lt;/code>&lt;/a> &lt;em>(merged 0 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/165504">Tracking issue for release notes of #164716: Lower UEFI targets through LLVM&amp;rsquo;s *uefi triple&lt;/a> &lt;em>(merged 7 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/164905">Tracking issue for release notes of #163458: stabilize {Rc, Arc}::is_unique&lt;/a> &lt;em>(merged 12 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166973">Retry linking without &lt;code>--no-rosegment&lt;/code> if unsupported&lt;/a> &lt;em>(merged 16 days ago)&lt;/em>&lt;/li>
