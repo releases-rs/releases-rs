@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Rust Versions on Rust Changelogs</title><link>https://releases.rs/</link><description>Recent content in Rust Versions on Rust Changelogs</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://releases.rs/index.xml" rel="self" type="application/rss+xml"/><item><title/><link>https://releases.rs/docs/1.102.0/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.102.0/</guid><description>&lt;h1 id="11020-nightly">1.102.0 nightly
- &lt;a class="anchor" href="#11020-nightly">#&lt;/a>&lt;/h1>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Rust Versions on Rust Changelogs</title><link>https://releases.rs/</link><description>Recent content in Rust Versions on Rust Changelogs</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://releases.rs/index.xml" rel="self" type="application/rss+xml"/><item><title/><link>https://releases.rs/docs/1.102.0/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.102.0/</guid><description>&lt;h1 id="11020">1.102.0
+ &lt;a class="anchor" href="#11020">#&lt;/a>&lt;/h1>
 &lt;blockquote class="book-hint warning">
-&lt;p>&lt;strong>Unreleased, branched from master&lt;/strong>&lt;/p>
+&lt;p>&lt;strong>Unreleased&lt;/strong>&lt;/p>
 &lt;ul>
-&lt;li>Will be stable on: &lt;em>4 February, 2027&lt;/em>&lt;/li>
-&lt;li>Branched from master on: &lt;em>18 December, 2026&lt;/em>&lt;/li>
+&lt;li>Will be stable on: &lt;em>18 March, 2027&lt;/em>&lt;/li>
+&lt;li>Will branch from master on: &lt;em>29 January, 2027&lt;/em>&lt;/li>
 &lt;/ul>
 &lt;/blockquote>
 &lt;ul>
@@ -19,13 +19,13 @@
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/153261">Partially stabilize &lt;code>ptr_alignment_type&lt;/code> as &lt;code>alignment_type&lt;/code>&lt;/a> &lt;em>(merged 40 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/159374">Lower #[no_mangle] to #[symbol_name]/#[link_name]&lt;/a> &lt;em>(merged 43 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/165037">Drop array elements in order after a partial move&lt;/a> &lt;em>(merged 43 days ago)&lt;/em>&lt;/li>
-&lt;/ul></description></item><item><title/><link>https://releases.rs/docs/1.101.0/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.101.0/</guid><description>&lt;h1 id="11010-beta">1.101.0 beta
- &lt;a class="anchor" href="#11010-beta">#&lt;/a>&lt;/h1>
+&lt;/ul></description></item><item><title/><link>https://releases.rs/docs/1.101.0/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.101.0/</guid><description>&lt;h1 id="11010-nightly">1.101.0 nightly
+ &lt;a class="anchor" href="#11010-nightly">#&lt;/a>&lt;/h1>
 &lt;blockquote class="book-hint warning">
 &lt;p>&lt;strong>Unreleased, branched from master&lt;/strong>&lt;/p>
 &lt;ul>
-&lt;li>Will be stable on: &lt;em>24 December, 2026&lt;/em>&lt;/li>
-&lt;li>Branched from master on: &lt;em>6 November, 2026&lt;/em>&lt;/li>
+&lt;li>Will be stable on: &lt;em>4 February, 2027&lt;/em>&lt;/li>
+&lt;li>Branched from master on: &lt;em>18 December, 2026&lt;/em>&lt;/li>
 &lt;/ul>
 &lt;/blockquote>
 &lt;ul>
@@ -44,44 +44,94 @@
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161015">Stabilize &lt;code>funnel_shifts&lt;/code> (including &lt;code>const&lt;/code>)&lt;/a> &lt;em>(merged 82 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/158186">Guarantee 8 bytes of alignment of RawWakerVTable&lt;/a> &lt;em>(merged 84 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/163366">Stabilize SyncView&lt;/a> &lt;em>(merged 85 days ago)&lt;/em>&lt;/li>
-&lt;/ul></description></item><item><title/><link>https://releases.rs/docs/1.100.1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.100.1/</guid><description>&lt;h1 id="11001">1.100.1
- &lt;a class="anchor" href="#11001">#&lt;/a>&lt;/h1>
-&lt;blockquote class="book-hint info">
+&lt;/ul></description></item><item><title/><link>https://releases.rs/docs/1.100.0/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.100.0/</guid><description>&lt;h1 id="11000-beta">1.100.0 beta
+ &lt;a class="anchor" href="#11000-beta">#&lt;/a>&lt;/h1>
+&lt;blockquote class="book-hint warning">
+&lt;p>&lt;strong>Unreleased, branched from master&lt;/strong>&lt;/p>
 &lt;ul>
-&lt;li>Released on: &lt;em>27 November, 2026&lt;/em>&lt;/li>
-&lt;li>This is a patch release&lt;/li>
+&lt;li>Will be stable on: &lt;em>24 December, 2026&lt;/em>&lt;/li>
+&lt;li>Branched from master on: &lt;em>6 November, 2026&lt;/em>&lt;/li>
 &lt;/ul>
 &lt;/blockquote>
-&lt;p>&lt;a id="1.100.1">&lt;/a>&lt;/p>
 &lt;ul>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/166229">library: fix regression where some types were not inferred as having &lt;code>Iterator&lt;/code> impls&lt;/a>
-&lt;ul>
-&lt;li>This backports a change to the unstable &lt;code>const&lt;/code> version of &lt;code>Iterator&lt;/code>, which
-unintentionally caused existing code to not be seen as implementing &lt;code>Iterator&lt;/code>
-when a valid implementation was present.&lt;/li>
-&lt;/ul>
-&lt;/li>
-&lt;/ul></description></item><item><title/><link>https://releases.rs/docs/1.100.0/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.100.0/</guid><description>&lt;h1 id="11000">1.100.0
- &lt;a class="anchor" href="#11000">#&lt;/a>&lt;/h1>
-&lt;blockquote class="book-hint info">
-&lt;ul>
-&lt;li>Released on: &lt;em>12 November, 2026&lt;/em>&lt;/li>
-&lt;li>Branched from master on: &lt;em>25 September, 2026&lt;/em>&lt;/li>
-&lt;/ul>
-&lt;/blockquote>
-&lt;p>&lt;a id="1.100.0-Language">&lt;/a>&lt;/p>
-&lt;h2 id="language">Language
- &lt;a class="anchor" href="#language">#&lt;/a>&lt;/h2>
-&lt;ul>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/155499">Stabilize never type&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/157036">Lint against repeated &lt;code>#[repr(..)]&lt;/code> attributes&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/158504">Stabilize &lt;code>extern &amp;quot;custom&amp;quot;&lt;/code>&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/160229">Extend &lt;code>dropping_references&lt;/code>, &lt;code>dropping_copy_types&lt;/code> and &lt;code>undropped_manually_drops&lt;/code> lints to &lt;code>drop_in_place&lt;/code>&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161005">&lt;code>unfulfilled_lint_expectations&lt;/code> no longer fires on &lt;code>#[expect(dead_code)]&lt;/code> inside code that is covered by a dead parent&amp;rsquo;s diagnostic&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/162160">Turn the error for &lt;code>repr(align)&lt;/code> fields in a &lt;code>repr(packed)&lt;/code> type into a deny-by-default lint &lt;code>aligned_fields_in_packed&lt;/code>&lt;/a>&lt;/li>
-&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/160564/">volatile: allow accesses to non-AM memory to trap&lt;/a>&lt;/li>
-&lt;/ul>
-&lt;p>&lt;a id="1.100.0-Compiler">&lt;/a>&lt;/p></description></item><item><title/><link>https://releases.rs/docs/1.99.1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.99.1/</guid><description>&lt;h1 id="1991">1.99.1
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/156646">Tracking issue for release notes of #154210: fix: fix the capture behavior of &lt;code>if let&lt;/code> in closures&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/156883">Tracking issue for release notes of #156882: alloc: stabilise &lt;code>Allocator&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/157830">Tracking issue for release notes of #162685: Tracking Issue for &lt;code>Vec::from_fn&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/157849">Tracking issue for release notes of #162856: Tracking issue for CommandExt::show_window&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/158197">Tracking issue for release notes of #155499: stabilize never type&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/158596">Tracking issue for release notes of #156749: remove &lt;code>box_patterns&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/158984">Tracking issue for release notes of #160544: Tracking Issue for &lt;code>{str, [T], Path}::trim_prefix&lt;/code> and &lt;code>{str, [T]}::trim_suffix&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/159141">Tracking issue for release notes of #158504: Stabilize &lt;code>extern &amp;quot;custom&amp;quot;&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/159911">Tracking issue for release notes of #157562: Avoid computing layout of enums with non-int discriminants&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/160656">Tracking issue for release notes of #159583: Add new &lt;code>invalid_markdown_table&lt;/code> rustdoc lint&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/160763">Tracking issue for release notes of #157036: lint against repeated repr attributes&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161104">Tracking issue for release notes of #158580: std: map ENOTSUP to ErrorKind::Unsupported&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161171">Tracking issue for release notes of #155942: Stabilize &lt;code>-Zprofile-sample-use&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161194">Tracking issue for release notes of #154992: Error on projection of dyn noncompat type in old trait solver&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161242">Tracking issue for release notes of #160668: enable next solver by default in orphanck&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161391">Tracking issue for release notes of #160203: &lt;code>Iterator::{min,max}(_by_key)&lt;/code> should use overridden &lt;code>min&lt;/code>/&lt;code>max&lt;/code>/&lt;code>lt&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161392">Tracking issue for release notes of #160643: Require windowed (and exception) for Xtensa ABI&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161462">Tracking issue for release notes of #160299: Stabilize &lt;code>bool::toggle&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161468">Tracking issue for release notes of #156160: feat: add symmetric PartialEq impls for Vec, &amp;amp;[T], &amp;amp;mut [T] versus Cow&amp;lt;&amp;rsquo;_, [T]&amp;gt;&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161469">Tracking issue for release notes of #160136: Add &lt;code>Default&lt;/code> implementation for &lt;code>std::sync::Once&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161470">Tracking issue for release notes of #160108: Stabilize &lt;code>windows_process_extensions_main_thread_handle&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161474">Tracking issue for release notes of #160436: stabilize &lt;code>Box::take&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161538">Tracking issue for release notes of #158515: Make let-else respect macro_rules expr metavariable grouping&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161539">Tracking issue for release notes of #160302: target_features: sse (or at least avx2) is incompatible with soft-float ABI&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161541">Tracking issue for release notes of #160229: Extend &lt;code>dropping_{references,copy_types}&lt;/code> lints to &lt;code>drop_in_place&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161885">Tracking issue for release notes of #161681: Cross-compile i686-pc-windows-gnu std from x86_64&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161933">Tracking issue for release notes of #160534: stabilize smart pointer map functions&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161936">Tracking issue for release notes of #158303: Always escape grapheme extenders in &lt;code>str::escape_debug&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161962">Tracking issue for release notes of #161886: compiler: Make +fix-cortex-a53-835769 a default feature for aarch64 fuchsia&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161983">Tracking issue for release notes of #161280: make target feature ABI check a hard error on ARM&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162205">Tracking issue for release notes of #161583: x86: on targets that requires SSE, use those registers for ABI&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162304">Tracking issue for release notes of #160911: Remove d32 feature from 32-bit Arm targets&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162586">Tracking issue for release notes of #161946: Generalise (most) impls on &lt;code>Box&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162587">Tracking issue for release notes of #162072: Add new Tier-3 target: &lt;code>powerpc64-sony-ps3&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162588">Tracking issue for release notes of #161940: Promote &lt;code>wasm32-wasip3&lt;/code> to a tier 2 target&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162646">Tracking issue for release notes of #161520: Stabilize &lt;code>core::mem::DropGuard&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162660">Tracking issue for release notes of #161312: libtest: Allow passing &amp;ndash;test-threads and &amp;ndash;color multiple times, with later arguments overriding earlier&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162689">Tracking issue for release notes of #162160: turn aligned-in-packed error into lint&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162696">Tracking issue for release notes of #161005: fix: unfulfilled nested dead code lint&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162697">Tracking issue for release notes of #161385: riscv: stabilize &amp;rsquo;d&amp;rsquo; and &amp;lsquo;f&amp;rsquo; target features&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162759">Tracking issue for release notes of #160712: windows-gnullvm: always link libunwind statically&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162894">Tracking issue for release notes of #161334: Fix soundness issues in std::sys::pal::sgx::waitqueue::unsafe_list&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/163351">Tracking issue for release notes of #161710: Stabilize &lt;code>mem::conjure_zst&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/163631">Tracking issue for release notes of #161805: Prefer ambiguous candidates when deduplicating traits in scope, so &lt;code>ambiguous_glob_imported_traits&lt;/code> doesn&amp;rsquo;t depend on import order&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/163967">Tracking issue for release notes of #163809: Switch TLS implementation for wasi and bump SDK version to 34&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/164661">Tracking issue for release notes of #161253: Implement &lt;code>AsMut&amp;lt;T&amp;gt;&lt;/code> and &lt;code>AsRef&amp;lt;T&amp;gt;&lt;/code> for &lt;code>!&lt;/code>.&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/165348">Tracking issue for release notes of #162929: Update unicode_data to Unicode version 18.0.0&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/165521">Tracking issue for release notes of #162504: Stabilize &lt;code>unsafe_cell_access&lt;/code>&lt;/a> &lt;em>(merged 38 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/156520">Tracking issue for release notes of #136327: Tracking Issue for &lt;code>unsafe_cell_access&lt;/code>&lt;/a> &lt;em>(merged 45 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/163708">Tracking issue for release notes of #162361: Performance regression in Criterion benchmark of AVX2 code on x86_64-pc-windows-msvc&lt;/a> &lt;em>(merged 45 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/164097">Tracking issue for release notes of #163364: make semicolon_in_expressions_from_non_local_macros not report-in-deps&lt;/a> &lt;em>(merged 71 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/163809">Switch TLS implementation for wasi and bump SDK version to 34&lt;/a> &lt;em>(merged 73 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162743">Tracking issue for release notes of #162423: Rename the src install build step to rust-src.&lt;/a> &lt;em>(merged 76 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/162423">Rename the src install build step to rust-src.&lt;/a> &lt;em>(merged 87 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/156882">alloc: stabilise &lt;code>Allocator&lt;/code>&lt;/a> &lt;em>(merged 88 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/162929">Update unicode_data to Unicode version 18.0.0&lt;/a> &lt;em>(merged 92 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161583">x86: on targets that requires SSE, use those registers for ABI&lt;/a> &lt;em>(merged 93 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/160911">Remove d32 feature from 32-bit Arm targets&lt;/a> &lt;em>(merged 96 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/162504">Stabilize &lt;code>unsafe_cell_access&lt;/code>&lt;/a> &lt;em>(merged 97 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161334">Fix soundness issues in std::sys::pal::sgx::waitqueue::unsafe_list&lt;/a> &lt;em>(merged 100 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161946">Generalise (most) impls on &lt;code>Box&lt;/code>&lt;/a> &lt;em>(merged 102 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/160712">windows-gnullvm: always link libunwind statically&lt;/a> &lt;em>(merged 103 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161940">Promote &lt;code>wasm32-wasip3&lt;/code> to a tier 2 target&lt;/a> &lt;em>(merged 106 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/162072">Add new Tier-3 target: &lt;code>powerpc64-sony-ps3&lt;/code>&lt;/a> &lt;em>(merged 106 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/162224">Tracking issue for release notes of #157968: Preserve ambiguous glob lint for subtrait method picks&lt;/a> &lt;em>(merged 108 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161886">compiler: Make +fix-cortex-a53-835769 a default feature for aarch64 fuchsia&lt;/a> &lt;em>(merged 113 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161981">Tracking issue for release notes of #161081: Add intrinsics for integer minimum and maximum&lt;/a> &lt;em>(merged 113 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161363">Tracking issue for release notes of #160745: make closures act like MaybeDangling&lt;/a> &lt;em>(merged 114 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161805">Prefer ambiguous candidates when deduplicating traits in scope, so &lt;code>ambiguous_glob_imported_traits&lt;/code> doesn&amp;rsquo;t depend on import order&lt;/a> &lt;em>(merged 114 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/161681">Cross-compile i686-pc-windows-gnu std from x86_64&lt;/a> &lt;em>(merged 116 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/155499">stabilize never type&lt;/a> &lt;em>(merged 118 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/161659">Tracking issue for release notes of #160705: Remove &lt;code>From&amp;lt;!&amp;gt; for T&lt;/code> &lt;em>reservation&lt;/em> impl&lt;/a> &lt;em>(merged 118 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/160299">Stabilize &lt;code>bool::toggle&lt;/code>&lt;/a> &lt;em>(merged 121 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/154210">fix: fix the capture behavior of &lt;code>if let&lt;/code> in closures&lt;/a> &lt;em>(merged 123 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/160643">Require windowed (and exception) for Xtensa ABI&lt;/a> &lt;em>(merged 123 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/158504">Stabilize &lt;code>extern &amp;quot;custom&amp;quot;&lt;/code>&lt;/a> &lt;em>(merged 127 days ago)&lt;/em>&lt;/li>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/160203">&lt;code>Iterator::{min,max}(_by_key)&lt;/code> should use overridden &lt;code>min&lt;/code>/&lt;code>max&lt;/code>/&lt;code>lt&lt;/code>&lt;/a> &lt;em>(merged 127 days ago)&lt;/em>&lt;/li>
+&lt;/ul></description></item><item><title/><link>https://releases.rs/docs/1.99.1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.99.1/</guid><description>&lt;h1 id="1991">1.99.1
  &lt;a class="anchor" href="#1991">#&lt;/a>&lt;/h1>
 &lt;blockquote class="book-hint info">
 &lt;ul>
