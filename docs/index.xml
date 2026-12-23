@@ -8,6 +8,7 @@
 &lt;/ul>
 &lt;/blockquote>
 &lt;ul>
+&lt;li>&lt;a href="https://github.com/rust-lang/rust/pull/166789">Document that SocketAddrV6 flowinfo is OS-dependent&lt;/a> &lt;em>(merged 0 days ago)&lt;/em>&lt;/li>
 &lt;li>&lt;a href="https://github.com/rust-lang/rust/issues/168056">Tracking issue for release notes of #167397: JoinHandle: mention that is_finished does not account for TLS destructors&lt;/a> &lt;em>(merged 1 day ago)&lt;/em>&lt;/li>
 &lt;/ul></description></item><item><title/><link>https://releases.rs/docs/1.102.0/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://releases.rs/docs/1.102.0/</guid><description>&lt;h1 id="11020-nightly">1.102.0 nightly
  &lt;a class="anchor" href="#11020-nightly">#&lt;/a>&lt;/h1>
