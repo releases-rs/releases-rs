@@ -1,8 +1,8 @@
 use crate::config::Config;
 use chrono::{Duration, NaiveDate, Utc};
-use regex::RegexBuilder;
+use regex::{Regex, RegexBuilder};
 use semver::Version;
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use tap::Tap;
 
 #[derive(Debug, Clone)]
@@ -26,6 +26,30 @@ fn parse_lenient_version(version: &str) -> Option<Version> {
     }
 
     Version::parse(version).ok()
+}
+
+fn normalize_link_label(label: &str) -> String {
+    label.split_whitespace().collect::<Vec<_>>().join(" ").to_lowercase()
+}
+
+// Link reference definitions (`[label]: url`) collected from a Markdown
+// document, keyed by normalized label. The first definition of a label
+// wins, matching how the whole document renders before it is split.
+fn link_reference_definitions(text: &str) -> HashMap<String, String> {
+    let mut definitions = HashMap::new();
+    for line in text.lines() {
+        let line = line.trim();
+        let Some(rest) = line.strip_prefix('[') else { continue };
+        let Some((label, destination)) = rest.split_once("]:") else { continue };
+        let destination = destination.trim_start();
+        if label.is_empty() || label.starts_with('^') || destination.is_empty() {
+            continue;
+        }
+        definitions
+            .entry(normalize_link_label(label))
+            .or_insert_with(|| line.to_string());
+    }
+    definitions
 }
 
 impl VersionManager {
@@ -61,7 +85,13 @@ impl VersionManager {
             .multi_line(true)
             .build()
             .unwrap();
-            
+        // Sections may use reference links whose definition lives in a
+        // different section (e.g. `[platform support page][platform-support-doc]`
+        // in older releases), so keep every definition from the full
+        // document to re-attach the ones a section is missing.
+        let definitions = link_reference_definitions(body);
+        let reference_re = Regex::new(r"\]\[([^\]]+)\]|\[([^\]]+)\]\[\]").unwrap();
+
         split_re
             .split(body)
             .filter_map(|s| {
@@ -70,7 +100,26 @@ impl VersionManager {
                     let version = &s[0..ws_idx];
                     let time: NaiveDate = s[ws_idx + 1..].trim_start()[1..11].parse().unwrap();
                     if let Some(version) = parse_lenient_version(version) {
-                        let changelog = rest.lines().skip(2).collect::<Vec<_>>().join("\n");
+                        let mut changelog = rest.lines().skip(2).collect::<Vec<_>>().join("\n");
+                        let defined: HashSet<String> =
+                            link_reference_definitions(&changelog).into_keys().collect();
+                        let mut missing: Vec<&String> = Vec::new();
+                        let mut seen: HashSet<String> = HashSet::new();
+                        for captures in reference_re.captures_iter(&changelog) {
+                            let label = captures.get(1).or_else(|| captures.get(2)).unwrap().as_str();
+                            let label = normalize_link_label(label);
+                            if defined.contains(&label) || !seen.insert(label.clone()) {
+                                continue;
+                            }
+                            if let Some(definition) = definitions.get(&label) {
+                                missing.push(definition);
+                            }
+                        }
+                        if !missing.is_empty() {
+                            changelog.push_str("\n\n");
+                            changelog.push_str(&missing.iter().map(|d| d.as_str()).collect::<Vec<_>>().join("\n"));
+                            changelog.push('\n');
+                        }
                         Some((version, (changelog, time)))
                     } else {
                         panic!("Lenient version parsing failed for '{version}'");
